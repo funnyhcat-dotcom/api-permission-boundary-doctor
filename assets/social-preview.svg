@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">api-permission-boundary-doctor</title>
+  <desc id="desc">CLI checker for API permission boundary documentation quality</desc>
+  <rect width="1200" height="630" fill="#0f172a"/>
+  <circle cx="1030" cy="120" r="220" fill="#8b5cf6" opacity="0.25"/>
+  <circle cx="150" cy="520" r="240" fill="#10b981" opacity="0.18"/>
+  <text x="80" y="165" fill="#c4b5fd" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700">zero-dependency CLI</text>
+  <text x="80" y="260" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="70" font-weight="800">api-permission-boundary-doctor</text>
+  <text x="84" y="340" fill="#e5e7eb" font-family="Arial, Helvetica, sans-serif" font-size="31">Audit roles, boundaries, evaluation order, resource scope, endpoint mappings, and 403s</text>
+  <rect x="80" y="415" width="1040" height="86" rx="18" fill="#111827" stroke="#475569"/>
+  <text x="116" y="469" fill="#6ee7b7" font-family="Menlo, Consolas, monospace" font-size="29">npx api-permission-boundary-doctor docs/permissions.md</text>
+</svg>
